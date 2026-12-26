@@ -1,4 +1,4 @@
-# OpenJioSTB-Systemless
+# NOT MEANT TO SHARE AS IT IS BASED ON SOMEONE ELSE'S WORK!! SO PLEASE RESPECT THE HARD WORK OF ORIGINAL  DEVS, MADE PUBLIC ONLY FOR CLOSED USER GROUP
 
 100% systemless **Magisk-based** JioSTB workbench for Android 11 Amlogic STBs (`JMS` & `JHS` series).
 
